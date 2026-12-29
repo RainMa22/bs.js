@@ -4,7 +4,7 @@ Simple, stupid, html-as-js single file JavaScript library
 
 to use: include this in the HTML 
 ```HTML
-<script src="https://https://raw.githubusercontent.com/RainMa22/bs.js/commit/<commit_number>/bs.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/RainMa22/bs.js@<commit_hash>"></script>
 ```
 
 ## Adding simple Single-Page App routing
@@ -45,3 +45,4 @@ window.addEventListener("popstate", () => {
     render(location.pathname);
 });
 ```
+
