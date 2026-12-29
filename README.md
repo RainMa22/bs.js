@@ -4,7 +4,24 @@ Simple, stupid, html-as-js single file JavaScript library
 
 to use: include this in the HTML 
 ```HTML
-<script src="https://cdn.jsdelivr.net/gh/RainMa22/bs.js@<commit_hash>"></script>
+<script src="https://cdn.jsdelivr.net/gh/RainMa22/bs.js@<commit_hash>/bs.js"></script>
+```
+
+## Basic usage
+
+The library provides element builders such as `div`, `h1`, and `a`. Pass their
+rendered result to `insertIn` to replace a container's contents:
+
+```html
+<main id="app"></main>
+<script src="https://cdn.jsdelivr.net/gh/RainMa22/bs.js@<commit_hash>/bs.js"></script>
+<script>
+const app = document.querySelector("#app");
+insertIn(app, div(
+    h1("Hello from bs.js").class("title"),
+    a("Visit the home page").href("/")
+).class("card"));
+</script>
 ```
 
 ## Adding simple Single-Page App routing
